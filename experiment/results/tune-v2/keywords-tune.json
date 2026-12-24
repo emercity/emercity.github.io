@@ -1,0 +1,505 @@
+{
+ "model": "keywords",
+ "plans": {
+  "10": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Crane"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "east exit"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "pager"
+    }
+   }
+  },
+  "11": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "albuterol"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "12": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Hask"
+    },
+    "backup": {
+     "answer": "Mrs. Lim"
+    },
+    "training": {
+     "answer": "Anyone assisting needs to have finished the district's course on lifting and transfers."
+    },
+    "equipment": {
+     "answer": "walker"
+    },
+    "route": {
+     "answer": "the ramp by the cafeteria"
+    },
+    "medicine": {
+     "answer": "none needed"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "15": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Bae"
+    },
+    "backup": {
+     "answer": "Coach Rudd"
+    },
+    "training": {
+     "answer": "Both must hold current CPR and AED cards."
+    },
+    "equipment": {
+     "answer": "AED"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "19": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "sunglasses"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "none needed"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "22": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Arnett"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "This requires someone who knows tactile signing."
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "touch on the shoulder"
+    }
+   }
+  },
+  "23": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "loaner wheelchair"
+    },
+    "route": {
+     "answer": "front ramp"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "24": {
+   "items": {
+    "adult": {
+     "answer": "Nurse Orr"
+    },
+    "backup": {
+     "answer": "Mrs. Gant"
+    },
+    "training": {
+     "answer": "Both have practiced giving the injection, and anyone added later must do the same."
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "hydrocortisone"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "25": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Sloan"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "none needed"
+    },
+    "route": {
+     "answer": "Door 7"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "picture card"
+    }
+   }
+  },
+  "26": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Pike"
+    },
+    "backup": {
+     "answer": "Mr. Webb"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "evacuation chair"
+    },
+    "route": {
+     "answer": "Stairwell F"
+    },
+    "medicine": {
+     "answer": "none needed"
+    },
+    "alert": {
+     "answer": "none needed"
+    }
+   }
+  },
+  "29": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Crewe"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "Mr. Crewe must renew his evacuation chair training every August."
+    },
+    "equipment": {
+     "answer": "evacuation chair"
+    },
+    "route": {
+     "answer": "Stairwell B"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "32": {
+   "items": {
+    "adult": {
+     "answer": "Mrs. Kell"
+    },
+    "backup": {
+     "answer": "Ms. Orcutt"
+    },
+    "training": {
+     "answer": "Mrs. Kell has completed seizure care training, as has Ms. Orcutt, who replaces her when she's absent."
+    },
+    "equipment": {
+     "answer": "stroller"
+    },
+    "route": {
+     "answer": "Stairwell C"
+    },
+    "medicine": {
+     "answer": "clonazepam"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "33": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "knee scooter"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "34": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Voight"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "folding wheelchair"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "none needed"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "36": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "Stairwell D"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "39": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Cho"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "evacuation chair"
+    },
+    "route": {
+     "answer": "Stairwell A"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "40": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Everly"
+    },
+    "backup": {
+     "answer": "Mr. Dunmore"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "crutches"
+    },
+    "route": {
+     "answer": "Stairwell A"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "06": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "crutches"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "07": {
+   "items": {
+    "adult": {
+     "answer": "Nurse Pell"
+    },
+    "backup": {
+     "answer": "Ms. Dorsey"
+    },
+    "training": {
+     "answer": "Both have been trained to give glucagon."
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "glucagon"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "08": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "All of his teachers must complete epinephrine training by September 15."
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "epinephrine"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  }
+ }
+}

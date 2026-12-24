@@ -1,0 +1,492 @@
+[
+ {
+  "student": "Noor",
+  "item": "adult",
+  "need": "Ms. Feld",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Noor",
+  "item": "backup",
+  "need": "Mr. Osei",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Noor",
+  "item": "training",
+  "need": "evacuation chair",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Noor",
+  "item": "equipment",
+  "need": "evacuation chair",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Noor",
+  "item": "route",
+  "need": "Stairwell C",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Caleb",
+  "item": "adult",
+  "need": "Mrs. Ibarra",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Caleb",
+  "item": "training",
+  "need": "seizure first aid",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Caleb",
+  "item": "medicine",
+  "need": "midazolam nasal spray",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Priya",
+  "item": "route",
+  "need": "main entrance",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Priya",
+  "item": "alert",
+  "need": "flashing light",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Owen",
+  "item": "adult",
+  "need": "Ms. Quill",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Owen",
+  "item": "backup",
+  "need": "Mr. Tate",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Owen",
+  "item": "training",
+  "need": "crisis prevention",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Owen",
+  "item": "equipment",
+  "need": "noise-reducing headphones",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Owen",
+  "item": "route",
+  "need": "gym doors",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Owen",
+  "item": "alert",
+  "need": "adult warns him first",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Zara",
+  "item": "adult",
+  "need": "Mr. Lund",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Zara",
+  "item": "training",
+  "need": "sighted guide",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Zara",
+  "item": "equipment",
+  "need": "white cane",
+  "model": false,
+  "words": false
+ },
+ {
+  "student": "Zara",
+  "item": "route",
+  "need": "Stairwell A",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Sofia",
+  "item": "adult",
+  "need": "Mr. Bright",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Sofia",
+  "item": "backup",
+  "need": "Ms. Yoo",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Sofia",
+  "item": "equipment",
+  "need": "evacuation sled",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Sofia",
+  "item": "route",
+  "need": "Stairwell D",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Grace",
+  "item": "adult",
+  "need": "Ms. Ferro",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Grace",
+  "item": "backup",
+  "need": "Ms. Adler",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Grace",
+  "item": "alert",
+  "need": "hand signal",
+  "model": false,
+  "words": false
+ },
+ {
+  "student": "Tyler",
+  "item": "adult",
+  "need": "Mr. Noonan",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Tyler",
+  "item": "route",
+  "need": "side door by the library",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Tyler",
+  "item": "alert",
+  "need": "call before a drill",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Ben",
+  "item": "adult",
+  "need": "Mrs. Vance",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Ben",
+  "item": "training",
+  "need": "orientation and mobility",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Ben",
+  "item": "route",
+  "need": "Stairwell B",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Ines",
+  "item": "equipment",
+  "need": "evacuation chair",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Ines",
+  "item": "route",
+  "need": "Stairwell A",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Kofi",
+  "item": "adult",
+  "need": "Ms. Ruiz",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Kofi",
+  "item": "backup",
+  "need": "Mr. Park",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Kofi",
+  "item": "equipment",
+  "need": "speech tablet",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Leo",
+  "item": "adult",
+  "need": "Mr. Dane",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Leo",
+  "item": "backup",
+  "need": "Ms. Kerr",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Leo",
+  "item": "training",
+  "need": "seizure response",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Leo",
+  "item": "equipment",
+  "need": "VNS magnet",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Leo",
+  "item": "medicine",
+  "need": "diazepam",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Yusuf",
+  "item": "adult",
+  "need": "Nurse Hale",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Yusuf",
+  "item": "backup",
+  "need": "Ms. Toomey",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Yusuf",
+  "item": "training",
+  "need": "ventilator care",
+  "model": false,
+  "words": false
+ },
+ {
+  "student": "Yusuf",
+  "item": "equipment",
+  "need": "portable ventilator",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Yusuf",
+  "item": "route",
+  "need": "Stairwell E",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Omar",
+  "item": "alert",
+  "need": "strobe light",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Skye",
+  "item": "adult",
+  "need": "Ms. Lowell",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Skye",
+  "item": "backup",
+  "need": "Dr. Finch",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Skye",
+  "item": "alert",
+  "need": "text message",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Wren",
+  "item": "adult",
+  "need": "Nurse Voss",
+  "model": false,
+  "words": true
+ },
+ {
+  "student": "Wren",
+  "item": "medicine",
+  "need": "clotting factor",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Malik",
+  "item": "adult",
+  "need": "Ms. Tully",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Malik",
+  "item": "backup",
+  "need": "Ms. Roper",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Malik",
+  "item": "training",
+  "need": "sign language",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Malik",
+  "item": "route",
+  "need": "west doors",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Malik",
+  "item": "alert",
+  "need": "flashing alarm",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Jonah",
+  "item": "adult",
+  "need": "Ms. Selby",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Jonah",
+  "item": "backup",
+  "need": "Mr. Innes",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Jonah",
+  "item": "training",
+  "need": "oxygen tank handling",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Jonah",
+  "item": "equipment",
+  "need": "portable oxygen tank",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Colin",
+  "item": "adult",
+  "need": "Mr. Reyes",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Colin",
+  "item": "backup",
+  "need": "Mrs. Shaw",
+  "model": true,
+  "words": false
+ },
+ {
+  "student": "Colin",
+  "item": "route",
+  "need": "Door 3",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Colin",
+  "item": "alert",
+  "need": "picture card",
+  "model": false,
+  "words": true
+ },
+ {
+  "student": "Vera",
+  "item": "adult",
+  "need": "Ms. Nash",
+  "model": true,
+  "words": true
+ },
+ {
+  "student": "Vera",
+  "item": "training",
+  "need": "epinephrine",
+  "model": false,
+  "words": false
+ },
+ {
+  "student": "Vera",
+  "item": "medicine",
+  "need": "epinephrine auto-injector",
+  "model": true,
+  "words": true
+ }
+]

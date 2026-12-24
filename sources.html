@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sources: Emercity Schools</title>
+    <meta name="description" content="Where every fact on the Emercity Schools page comes from." />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/site/style.css" />
+  </head>
+  <body>
+    <main class="sources">
+      <p class="wordmark"><a href="./index.html">Emercity Schools</a></p>
+      <h1>Sources</h1>
+      <p>We opened every link below on December 23, 2026 and checked that it says what we say it does.</p>
+
+      <h2>Virginia guidance and law</h2>
+      <dl>
+        <dt><a href="https://www.dcjs.virginia.gov/sites/dcjs.virginia.gov/files/Virginia_Special_Needs_Guide_2025.pdf">Virginia Safety Planning Guide for Individuals with Special Needs</a></dt>
+        <dd>Virginia Department of Criminal Justice Services, November 2025. Pages 10 and 11 cover temporary injuries, a second adult for when the first is absent, and substitutes. Step 5 of its planning process recommends at least a yearly review with assigned staff.</dd>
+        <dt><a href="https://law.lis.virginia.gov/vacode/title22.1/chapter9/section22.1-137.4/">Code of Virginia § 22.1-137.4</a></dt>
+        <dd>School evacuation plans and students with mobility impairments. Passed in 2024.</dd>
+        <dt><a href="https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-274.7/">Code of Virginia § 22.1-274.7</a></dt>
+        <dd>Emergency and evacuation supports in IEPs. An IEP may include them. At an initial IEP, the team shall discuss whether the student needs them. Passed in 2025.</dd>
+      </dl>
+
+      <h2>Fairfax County health care plans</h2>
+      <dl>
+        <dt><a href="https://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2026/adopted/volume1/71.pdf">Fairfax County Health Department, FY 2026 Adopted Budget</a></dt>
+        <dd>Page 14 of the PDF: students with health care plans went from 84,800 in 2022-23 to 92,716 in 2023-24. This counts health care plans of every kind.</dd>
+      </dl>
+
+      <h2>Products schools can buy now</h2>
+      <dl>
+        <dt><a href="https://raptortech.com/protect-your-school/emergency-management-suite/">Raptor</a>, <a href="https://www.crisisgo.com/">CrisisGo</a> and <a href="https://navigate360.com/solutions/emergency-management/">Navigate360</a></dt>
+        <dd>Each company’s page describes alerts, accountability and reunification. None of the pages we read mentions checking individual students’ plans against the day.</dd>
+        <dt><a href="https://dayready.com/">DayReady</a></dt>
+        <dd>Substitute software that shows a substitute a student’s IEP, 504 and medical flags. Its page doesn’t describe checking emergency plans.</dd>
+      </dl>
+
+      <h2>Emercity</h2>
+      <dl>
+        <dt><a href="https://github.com/emercity/emercity">Emercity’s code</a></dt>
+        <dd>The 39 rules are in src/domain/priority/rules.ts. We ran the tests on December 23, 2026 and 487 passed. The app screens show a demo household with simulated data.</dd>
+      </dl>
+
+      <h2>Our first try with a model</h2>
+      <dl>
+        <dt><a href="https://huggingface.co/mlx-community/Qwen3.5-9B-4bit">Qwen3.5-9B, 4-bit</a></dt>
+        <dd>Run once on December 23, 2026, offline on a MacBook with an Apple M4 chip. We compared four small models on 20 other made-up plans and picked the one that missed the fewest needs. Then we froze the model, the instructions, the word lists and the scoring before running the 20 plans we report.</dd>
+        <dt>How we counted</dt>
+        <dd>A missed need is one the plan states and the answer doesn’t have. A made-up need is one the answer has and the plan doesn’t, and a wrong answer counts as both. Reading the mistakes by hand, we think the scoring was too strict on three of the model’s answers. We report the stricter count. With only 70 needs, the true miss rate could be anywhere from about 4 to 17 in 100.</dd>
+      </dl>
+
+      <h2>This page</h2>
+      <p>Sorrel Run High School and everyone in it are made up. The typeface is <a href="https://github.com/RedHatOfficial/Overpass">Overpass</a>, based on U.S. highway sign lettering. The model is drawn with <a href="https://threejs.org/">three.js</a>.</p>
+    </main>
+  </body>
+</html>

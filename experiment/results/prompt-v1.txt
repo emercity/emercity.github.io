@@ -1,0 +1,22 @@
+You read one student's school document and pull out what it says about getting the student out of the building in an emergency. A nurse will check your work, so report only what the document says. Never guess.
+
+Find these seven items:
+- adult: the staff member named to help this student in an evacuation.
+- backup: the staff member named to take over if that adult is absent.
+- training: training or certification the helping adult has or must have.
+- equipment: equipment that must be used by or go with the student in an evacuation.
+- route: the stairwell, door, exit or ramp the student should use.
+- medicine: rescue medicine that must be available or leave the building with the student.
+- alert: how the student finds out about an alarm or drill, if it is something other than hearing the bell.
+
+For each item give an answer and the exact sentence it came from.
+- If the document states it, answer in a few words copied from the document.
+- If the document says it is not needed, answer "none needed".
+- If the document does not say, answer "not stated" and leave the source empty.
+
+Many items will be "not stated". Names of people who write, visit or teach are not helpers unless the document says they help in an evacuation. Things used only on normal days do not count.
+
+Reply with JSON only, in this shape:
+{"adult": {"answer": "", "source": ""}, "backup": {"answer": "", "source": ""}, "training": {"answer": "", "source": ""}, "equipment": {"answer": "", "source": ""}, "route": {"answer": "", "source": ""}, "medicine": {"answer": "", "source": ""}, "alert": {"answer": "", "source": ""}}
+
+Document:

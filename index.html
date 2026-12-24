@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emercity Schools: does every student’s emergency plan still work today?</title>
+    <meta name="description" content="Emercity Schools would check every student’s emergency plan against the school day, every morning, and find who can step in when one breaks. A proposal by four TJHSST juniors." />
+    <meta property="og:title" content="Emercity Schools" />
+    <meta property="og:description" content="Checking every student’s emergency plan against the school day, every morning. A proposal by four TJHSST juniors." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://emercity.github.io/" />
+    <link rel="preload" href="./fonts/overpass-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/site/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#how">Skip to how it would work</a>
+    <main>
+      <section class="school" id="school" aria-label="The idea, acted out in a model school">
+        <div class="words">
+          <div class="opening" data-beat="open">
+            <header>
+              <p class="wordmark">Emercity Schools</p>
+              <p>From the team behind Emercity, which won the 2026 Congressional App Challenge in Virginia’s 10th District.</p>
+            </header>
+            <h1>Does every student’s emergency plan still work today?</h1>
+            <p class="claim">Emercity Schools would check every plan against the school day, every morning, and find who can step in when one breaks.</p>
+            <p>Some students need a certain adult, route or piece of equipment to get out safely. Say Ms. Ortiz brings Maya downstairs in an evacuation chair. If Ms. Ortiz is out sick, that plan is broken, and it still looks fine on paper.</p>
+            <p class="ways"><a class="block" href="#maya">See it happen</a> <a href="#try">Try it yourself</a></p>
+          </div>
+
+          <section class="beat" data-beat="plan" id="maya">
+            <h2>Maya has a good plan</h2>
+            <p>Maya uses a wheelchair. Third period is upstairs, in Room 204. If the alarm goes off, Ms. Ortiz brings Maya down Stairwell A in the evacuation chair.</p>
+          </section>
+          <section class="beat" data-beat="sick">
+            <h2>On Tuesday, Ms. Ortiz calls in sick</h2>
+            <p>Mr. Gray fills in. Nobody tells him about Maya, and he isn’t trained on the chair. The plan on file hasn’t changed, so it still looks finished.</p>
+          </section>
+          <section class="beat" data-beat="alarm">
+            <h2>Without a check, the alarm finds out</h2>
+            <p>In this drill, everyone walks out except Maya, who is upstairs waiting for an adult who isn’t in the building.</p>
+          </section>
+          <section class="beat" data-beat="check">
+            <h2>With a check, the school knows at 7:00</h2>
+            <p>Written rules compare every plan with the day: who is out, which rooms moved, which stairs are open. Maya’s plan breaks in periods 3 and 5. Nico’s breaks in 2 and 6.</p>
+          </section>
+          <section class="beat" data-beat="cover">
+            <h2>Then it finds who can help</h2>
+            <p>Mr. Abara is trained on the chair, free third period and on the same floor. A person assigns him, and Maya’s third period is covered before school starts.</p>
+          </section>
+
+          <section class="beat try" data-beat="try" id="try">
+            <h2>Now change the day yourself</h2>
+            <p>The rules run in your browser. Nobody scripted what breaks.</p>
+            <fieldset class="changes" id="change" tabindex="-1">
+              <legend>Change the day</legend>
+              <button type="button" class="link" id="reset" hidden>Reset</button>
+            </fieldset>
+            <p class="hint">Or click anyone in the school. Navy pieces are students with plans, blue ones are staff.</p>
+            <p class="madeup">This school and everyone in it are made up. No professional has reviewed the rules.</p>
+          </section>
+        </div>
+
+        <div class="pane">
+          <div class="field" id="stage">
+            <div class="model" id="model" aria-hidden="true"></div>
+            <div class="tags" id="tags" aria-hidden="true"></div>
+            <p class="tip" id="tip" aria-hidden="true" hidden></p>
+            <p class="nomodel" id="nomodel" hidden>This browser can’t draw the 3D model. Everything else here still works, including the drill.</p>
+            <div class="view" id="view" role="group" aria-label="View">
+              <button type="button" data-view="building" aria-pressed="true">Building</button>
+              <button type="button" data-view="plan" aria-pressed="false">Floor plan</button>
+            </div>
+          </div>
+          <div class="side">
+            <div class="find"><select id="find" aria-label="Find a person or place"></select></div>
+            <aside class="card" id="card" aria-label="Details" tabindex="-1" hidden></aside>
+          </div>
+        </div>
+
+        <div class="strip" id="strip">
+          <div class="verdict"><h2 id="verdict" tabindex="-1"></h2><p id="context"></p></div>
+          <fieldset class="bells"><legend class="sr">Period</legend></fieldset>
+          <button type="button" class="play" id="play">Play the day</button>
+          <button type="button" class="drill" id="drill">Run a fire drill</button>
+        </div>
+      </section>
+
+      <details class="whole">
+        <summary>See all eight plans across the whole day</summary>
+        <p>A line runs high when a student is upstairs and low when they’re on floor 1. Where a plan stops working, the line breaks. Pick any stop to see it in the model.</p>
+        <table class="day" id="day" aria-label="Every plan in every period"></table>
+        <h2>The model as a list</h2>
+        <div id="rooms"></div>
+      </details>
+
+      <section class="part" id="how" aria-labelledby="how-title">
+        <div class="part-head">
+          <h2 id="how-title">How it would work</h2>
+          <p>AI reads and drafts. Written rules do the checking. People make every decision.</p>
+        </div>
+        <ol class="steps">
+          <li class="by-ai">
+            <p class="who">AI reads</p>
+            <div><h3>Once for each student</h3><p>A language model reads documents the school already has, like an IEP or a nurse’s health care plan. It lists each need with the sentence it came from.</p></div>
+          </li>
+          <li class="by-person">
+            <p class="who">A person confirms</p>
+            <div><h3>Before anything is used</h3><p>A nurse or case manager approves or fixes every line.</p></div>
+          </li>
+          <li class="by-rules">
+            <p class="who">Rules check</p>
+            <div><h3>Every school morning</h3><p>They compare each plan with that day’s absences, rooms, stairwells and equipment. Anything unknown counts as a gap.</p></div>
+          </li>
+          <li class="by-person">
+            <p class="who">A person assigns</p>
+            <div><h3>When a plan breaks</h3><p>The rules list staff who are trained, free and close by. Someone at the school picks.</p></div>
+          </li>
+          <li class="by-ai">
+            <p class="who">AI drafts, a person sends</p>
+            <div><h3>Before first period</h3><p>The substitute gets a short note written from confirmed facts.</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="part why" id="why" aria-labelledby="why-title">
+        <div class="part-head">
+          <h2 id="why-title">Virginia’s guide says to review plans at least yearly. We’d check them every morning.</h2>
+        </div>
+        <dl class="reasons-why">
+          <div><dt>The state’s guide</dt><dd><a href="https://www.dcjs.virginia.gov/sites/dcjs.virginia.gov/files/Virginia_Special_Needs_Guide_2025.pdf">It says</a> a plan should name a second adult in case the first is absent, and that substitutes must know the plan. It covers short-term injuries too, like a broken leg.</dd></div>
+          <div><dt>The law</dt><dd>School evacuation plans must <a href="https://law.lis.virginia.gov/vacode/title22.1/chapter9/section22.1-137.4/">seek to maximize the chance</a> for students with mobility impairments to get out alongside everyone else. Since 2025, an IEP <a href="https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-274.7/">may include evacuation supports</a>, and the team has to discuss them at a student’s first IEP.</dd></div>
+          <div><dt>The numbers</dt><dd>Fairfax County’s school health program had <a href="https://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2026/adopted/volume1/71.pdf">92,716 students with health care plans</a> in 2023-24, up from 84,800 a year earlier. That’s every kind of health plan, so it isn’t a count of evacuation plans.</dd></div>
+          <div><dt>What schools can buy</dt><dd>Raptor, CrisisGo and Navigate360 sell alerts, student accountability and reunification. DayReady shows substitutes a student’s IEP and 504 flags. We haven’t found a tool built around checking every student’s plan each morning.</dd></div>
+        </dl>
+      </section>
+
+      <section class="part" id="ai" aria-labelledby="ai-title">
+        <div class="part-head">
+          <h2 id="ai-title">What the AI does, and where it stops</h2>
+          <p>It turns paragraphs into a list a person can check. It never decides whether a plan works, who helps, or what to do in an emergency.</p>
+          <p>This example is made up, and so is the list beside it. Point at a line to see where it came from.</p>
+        </div>
+        <div class="reading" id="reading">
+          <div class="document">
+            <h3>From a made-up plan</h3>
+            <p>Maya uses a wheelchair. <mark data-need="adult equipment">When Maya is on the second floor, Ms. Ortiz will bring Maya down Stairwell A in the evacuation chair.</mark> <mark data-need="route">If Stairwell A is blocked, they will use Stairwell B.</mark> <mark data-need="alarm">Maya can hear the fire alarm.</mark></p>
+          </div>
+          <div class="needs">
+            <h3>What the nurse would check</h3>
+            <dl>
+              <div data-need="adult"><dt>Adult</dt><dd>Ms. Ortiz</dd></div>
+              <div data-need="equipment"><dt>Equipment</dt><dd>Evacuation chair</dd></div>
+              <div data-need="route"><dt>Way out</dt><dd>Stairwell A, or B if A is blocked</dd></div>
+              <div data-need="alarm"><dt>Alarm</dt><dd>Hears it</dd></div>
+              <div data-need="backup" class="missing"><dt>If Ms. Ortiz is out</dt><dd>Not stated</dd></div>
+            </dl>
+            <p>The plan never says who steps in, so the model has to answer “not stated.”</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="part" id="first-try" aria-labelledby="first-try-title">
+        <div class="part-head">
+          <h2 id="first-try-title">Our first try with a model</h2>
+          <p>We ran a small open-weight model on a laptop, over 20 made-up plans it hadn’t been tuned on, and compared it with a simple keyword search. Together the plans state 70 needs.</p>
+        </div>
+        <div>
+          <div class="tries" id="tries">
+            <div><h3>The model missed 6 of 70</h3><div class="squares" data-by="model"></div></div>
+            <div><h3>The keyword search missed 44 of 70</h3><div class="squares" data-by="words"></div></div>
+            <p class="which" id="which" aria-hidden="true">Each square is one need. Hollow means it was missed. Point at one to see it.</p>
+          </div>
+          <table class="scores">
+            <thead><tr><th scope="col">Worst mistake first</th><th scope="col">Model</th><th scope="col">Keyword search</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Missed needs</th><td>6 of 70</td><td>44 of 70</td></tr>
+              <tr><th scope="row">Made-up needs</th><td>9</td><td>9</td></tr>
+              <tr><th scope="row">Said “not stated” when the plan was silent</th><td>58 of 62</td><td>61 of 62</td></tr>
+            </tbody>
+          </table>
+          <p>Every sentence the model quoted is really in the plans. Some made-up needs were real things in the wrong place, like calling an epinephrine injector equipment.</p>
+          <p>This falls short of our targets below, and it wasn’t a blind test, because Claude, an AI model, wrote the plans, the answer key and the instructions. The plans are about 66 words each, and real ones are longer. The keyword search only knew words from 20 other plans.</p>
+        </div>
+      </section>
+
+      <section class="part built" id="built" aria-labelledby="built-title">
+        <div class="part-head">
+          <h2 id="built-title">We’ve built this for homes already</h2>
+          <p>Emercity ranks every person and pet in a home by who needs help first, for six kinds of emergency, and it’s built to work with no signal. It won the 2026 Congressional App Challenge for Virginia’s 10th District.</p>
+          <p>We built it for Loudoun County and want to reach nearby counties like Fairfax. We’ve also written a research paper about testing it, for an IEEE conference.</p>
+        </div>
+        <div>
+          <div class="screens">
+            <figure><img src="./images/emercity-home.jpg" width="640" height="1391" loading="lazy" alt="Emercity home screen for a demo household: no alerts, a readiness score, and who needs help first in a flood." /><figcaption>Home</figcaption></figure>
+            <figure><img src="./images/emercity-why.jpg" width="640" height="1391" loading="lazy" alt="Priority order for a power outage, with a sheet explaining why Grandma is first: depends on an oxygen concentrator that needs power." /><figcaption>Why Grandma is first</figcaption></figure>
+            <figure><img src="./images/emercity-emergency.jpg" width="640" height="1391" loading="lazy" alt="Emergency Mode during a power outage, with the next step to take for the household." /><figcaption>During an outage</figcaption></figure>
+          </div>
+          <table class="map">
+            <caption class="sr">How each part of Emercity carries over to schools</caption>
+            <thead><tr><th scope="col">Emercity, for a home</th><th scope="col">Emercity Schools</th></tr></thead>
+            <tbody>
+              <tr><td>Who in this home needs help first?</td><td>Whose plan is broken, and who can cover it?</td></tr>
+              <tr><td>39 written rules, each with a plain reason</td><td>16 so far in the model above</td></tr>
+              <tr><td>No battery time entered counts as under two hours</td><td>Anything a plan doesn’t state counts as a gap</td></tr>
+              <tr><td>No AI makes an emergency decision</td><td>Same rule</td></tr>
+              <tr><td>487 automated tests, 46 made-up households</td><td>Tested on every mix of the four changes above</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="part" id="privacy" aria-labelledby="privacy-title">
+        <div class="part-head">
+          <h2 id="privacy-title">Who would see what</h2>
+          <p>So far we’ve only used made-up data. Student records shouldn’t go to a public AI service, so we’d run open-weight models inside a protected environment.</p>
+        </div>
+        <div>
+          <table class="sees">
+            <thead><tr><th scope="col">Who</th><th scope="col">Sees</th><th scope="col">Doesn’t see</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Nurse or case manager</th><td>The full plan, for their own students</td><td>Other students’ plans</td></tr>
+              <tr><th scope="row">Front office</th><td>Which plans broke and who can cover</td><td>Diagnoses</td></tr>
+              <tr><th scope="row">The adult helping</th><td>The student’s name, room and what to do</td><td>Diagnoses, or anyone else’s plan</td></tr>
+              <tr><th scope="row">Our team</th><td>Made-up or anonymized plans</td><td>Any student’s name</td></tr>
+            </tbody>
+          </table>
+          <p>For a pilot we’d need a data agreement, plans with the names taken out, the daily absence, room and closure lists, and a nurse or case manager to tell us what we got wrong.</p>
+        </div>
+      </section>
+
+      <section class="part" id="plan" aria-labelledby="plan-title">
+        <div class="part-head">
+          <h2 id="plan-title">February to May</h2>
+          <p>This is what we’d do in SAIL. We’d need university GPUs to run private models, anonymized district data, and people who will tear our rules apart.</p>
+        </div>
+        <div>
+          <ol class="months">
+            <li><h3>February</h3><p>Get the rules in front of a nurse, a special education teacher and an emergency manager. Write made-up plans, answer key first.</p></li>
+            <li><h3>March</h3><p>Run open-weight models on the plans. Compare them with a simple keyword search.</p></li>
+            <li><h3>April</h3><p>Join reading, confirming and checking into one tool. Test it in the district sandbox.</p></li>
+            <li><h3>May</h3><p>Have school staff try it on made-up mornings. Publish what worked and what didn’t.</p></li>
+          </ol>
+          <table class="targets">
+            <thead><tr><th scope="col">What we’ll measure</th><th scope="col">Target</th></tr></thead>
+            <tbody>
+              <tr><td>Needs the model missed</td><td>Fewer than 5 in 100</td></tr>
+              <tr><td>Needs the model made up</td><td>Fewer than 2 in 100</td></tr>
+              <tr><td>Both, next to a keyword search</td><td>Better on both</td></tr>
+            </tbody>
+          </table>
+          <p>Missed needs come first, because nobody knows to look for them. These are targets, and our first try didn’t meet them.</p>
+        </div>
+      </section>
+
+      <section class="part unknown" id="unknown" aria-labelledby="unknown-title">
+        <div class="part-head"><h2 id="unknown-title">What we don’t know yet</h2></div>
+        <div>
+          <ul>
+            <li>No professional has reviewed our rules.</li>
+            <li>We haven’t seen any real school data.</li>
+            <li>No school has tried this.</li>
+            <li>We don’t have a district partner.</li>
+          </ul>
+          <p>We’d love to hear your feedback, especially if you’re a school nurse, a special education teacher or an emergency manager. Feel free to <a href="#contact">reach out</a>.</p>
+        </div>
+      </section>
+      <p class="sr" role="status" id="announce"></p>
+      <noscript><p>The model school needs JavaScript. It runs the plan-checking rules in your browser.</p></noscript>
+    </main>
+
+    <footer class="foot">
+      <p class="wordmark">Emercity Schools</p>
+      <div>
+        <p>Made by Pranav Venkateswaran, Siddarth Sankar, Akshay Chapuri and Siva Annand, juniors at Thomas Jefferson High School for Science and Technology.</p>
+        <ul>
+          <li><a href="https://github.com/emercity/emercity">Emercity’s code</a></li>
+          <li><a href="https://pranavvenkat23.github.io/projects/emercity/">Emercity design notes</a></li>
+          <li><a href="./sources.html">Sources</a></li>
+          <li id="contact">Contact: <a href="https://github.com/emercity/emercity.github.io/issues">write to us on GitHub</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

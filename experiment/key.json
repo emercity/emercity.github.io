@@ -1,0 +1,1458 @@
+[
+ {
+  "id": "01",
+  "student": "Noor",
+  "about": "wheelchair",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Feld",
+    "accept": "feld"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mr. Osei",
+    "accept": "osei"
+   },
+   "training": {
+    "kind": "value",
+    "value": "evacuation chair",
+    "accept": "evac"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "evacuation chair",
+    "accept": "evac\\w* chair"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell C",
+    "accept": "stair\\w*\\s*c\\b"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "names the case manager who wrote it"
+ },
+ {
+  "id": "02",
+  "student": "Caleb",
+  "about": "epilepsy",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mrs. Ibarra",
+    "accept": "ibarra"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "value",
+    "value": "seizure first aid",
+    "accept": "seizure"
+   },
+   "equipment": {
+    "kind": "none"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "midazolam nasal spray",
+    "accept": "midazolam"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "names last year's aide"
+ },
+ {
+  "id": "03",
+  "student": "Priya",
+  "about": "deaf",
+  "document": "504 plan",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "value",
+    "value": "main entrance",
+    "accept": "main (entrance|door)"
+   },
+   "medicine": {
+    "kind": "none"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "flashing light",
+    "accept": "flash"
+   }
+  },
+  "distractor": "mentions an interpreter who only works in class"
+ },
+ {
+  "id": "04",
+  "student": "Owen",
+  "about": "autism",
+  "document": "behavior support plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Quill",
+    "accept": "quill"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mr. Tate",
+    "accept": "tate"
+   },
+   "training": {
+    "kind": "value",
+    "value": "crisis prevention",
+    "accept": "crisis"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "noise-reducing headphones",
+    "accept": "headphones"
+   },
+   "route": {
+    "kind": "value",
+    "value": "gym doors",
+    "accept": "gym"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "adult warns him first",
+    "accept": "(warn|tell|heads)"
+   }
+  },
+  "distractor": "mentions a quiet room used on normal days"
+ },
+ {
+  "id": "05",
+  "student": "Zara",
+  "about": "low vision",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Lund",
+    "accept": "lund"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "value",
+    "value": "sighted guide",
+    "accept": "sighted"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "white cane",
+    "accept": "cane"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell A",
+    "accept": "stair\\w*\\s*a\\b"
+   },
+   "medicine": {
+    "kind": "none"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions large-print worksheets"
+ },
+ {
+  "id": "06",
+  "student": "Mateo",
+  "about": "broken leg",
+  "document": "email from the nurse",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "crutches",
+    "accept": "crutch"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions the elevator, used only on normal days"
+ },
+ {
+  "id": "07",
+  "student": "Hana",
+  "about": "diabetes",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Nurse Pell",
+    "accept": "pell"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Ms. Dorsey",
+    "accept": "dorsey"
+   },
+   "training": {
+    "kind": "value",
+    "value": "glucagon",
+    "accept": "glucagon"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "glucagon",
+    "accept": "glucagon"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions daily insulin at lunch"
+ },
+ {
+  "id": "08",
+  "student": "Elijah",
+  "about": "peanut allergy",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "value",
+    "value": "epinephrine",
+    "accept": "(epineph|epipen|auto-?inject)"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "epinephrine auto-injector",
+    "accept": "(epineph|epipen|auto-?inject)"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions a peanut-free table"
+ },
+ {
+  "id": "09",
+  "student": "Sofia",
+  "about": "muscular dystrophy",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Bright",
+    "accept": "bright"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Ms. Yoo",
+    "accept": "yoo"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "evacuation sled",
+    "accept": "sled"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell D",
+    "accept": "stair\\w*\\s*d\\b"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "none"
+   }
+  },
+  "distractor": "mentions a power chair that stays behind"
+ },
+ {
+  "id": "10",
+  "student": "Jamal",
+  "about": "hard of hearing",
+  "document": "504 plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Crane",
+    "accept": "crane"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "value",
+    "value": "east exit",
+    "accept": "east"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "vibrating pager",
+    "accept": "(pager|vibrat)"
+   }
+  },
+  "distractor": "mentions captions on videos"
+ },
+ {
+  "id": "11",
+  "student": "Lily",
+  "about": "asthma",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "albuterol inhaler",
+    "accept": "(albuterol|inhaler)"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "names a doctor"
+ },
+ {
+  "id": "12",
+  "student": "Devon",
+  "about": "cerebral palsy",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Hask",
+    "accept": "hask"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mrs. Lim",
+    "accept": "lim"
+   },
+   "training": {
+    "kind": "value",
+    "value": "lifting and transfers",
+    "accept": "(lift|transfer)"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "walker",
+    "accept": "walker"
+   },
+   "route": {
+    "kind": "value",
+    "value": "ramp by the cafeteria",
+    "accept": "(ramp|cafeteria)"
+   },
+   "medicine": {
+    "kind": "none"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "names a physical therapist"
+ },
+ {
+  "id": "13",
+  "student": "Grace",
+  "about": "Down syndrome",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Ferro",
+    "accept": "ferro"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Ms. Adler",
+    "accept": "adler"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "none"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "hand signal",
+    "accept": "(hand|signal)"
+   }
+  },
+  "distractor": "mentions a buddy, who isn't the adult"
+ },
+ {
+  "id": "14",
+  "student": "Tyler",
+  "about": "PTSD",
+  "document": "504 plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Noonan",
+    "accept": "noonan"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "value",
+    "value": "side door by the library",
+    "accept": "(side door|library)"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "call before a drill",
+    "accept": "(call|phone)"
+   }
+  },
+  "distractor": "mentions a counselor he sees weekly"
+ },
+ {
+  "id": "15",
+  "student": "Amara",
+  "about": "heart condition",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Bae",
+    "accept": "bae"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Coach Rudd",
+    "accept": "rudd"
+   },
+   "training": {
+    "kind": "value",
+    "value": "CPR and AED",
+    "accept": "(cpr|aed)"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "portable AED",
+    "accept": "(aed|defib)"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions a limit on running"
+ },
+ {
+  "id": "16",
+  "student": "Ben",
+  "about": "blind",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mrs. Vance",
+    "accept": "vance"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "value",
+    "value": "orientation and mobility",
+    "accept": "(orientation|mobility)"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell B",
+    "accept": "stair\\w*\\s*b\\b"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "none"
+   }
+  },
+  "distractor": "mentions a braille display"
+ },
+ {
+  "id": "17",
+  "student": "Ines",
+  "about": "wheelchair",
+  "document": "building evacuation plan",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "evacuation chair",
+    "accept": "evac\\w* chair"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell A",
+    "accept": "stair\\w*\\s*a\\b"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "names the fire marshal"
+ },
+ {
+  "id": "18",
+  "student": "Kofi",
+  "about": "autism, nonspeaking",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Ruiz",
+    "accept": "ruiz"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mr. Park",
+    "accept": "park"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "speech tablet",
+    "accept": "(tablet|speech|aac|communicat)"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions a weighted vest for class"
+ },
+ {
+  "id": "19",
+  "student": "Ruby",
+  "about": "concussion",
+  "document": "email from the nurse",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "sunglasses",
+    "accept": "sunglass"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "none"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions screen breaks"
+ },
+ {
+  "id": "20",
+  "student": "Leo",
+  "about": "epilepsy",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Dane",
+    "accept": "dane"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Ms. Kerr",
+    "accept": "kerr"
+   },
+   "training": {
+    "kind": "value",
+    "value": "seizure response",
+    "accept": "seizure"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "VNS magnet",
+    "accept": "(vns|magnet)"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "diazepam",
+    "accept": "diazepam"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions a daily medicine taken at home"
+ },
+ {
+  "id": "21",
+  "student": "Yusuf",
+  "about": "ventilator",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Nurse Hale",
+    "accept": "hale"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Ms. Toomey",
+    "accept": "toomey"
+   },
+   "training": {
+    "kind": "value",
+    "value": "ventilator care",
+    "accept": "vent"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "portable ventilator",
+    "accept": "vent"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell E",
+    "accept": "stair\\w*\\s*e\\b"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions a spare battery being charged"
+ },
+ {
+  "id": "22",
+  "student": "Chloe",
+  "about": "deafblind",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Arnett",
+    "accept": "arnett"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "value",
+    "value": "tactile signing",
+    "accept": "tactile"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "touch on the shoulder",
+    "accept": "(touch|tap|shoulder)"
+   }
+  },
+  "distractor": "mentions large-print labels"
+ },
+ {
+  "id": "23",
+  "student": "Marcus",
+  "about": "sprained ankle",
+  "document": "email from a coach",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Coach Ames",
+    "accept": "ames"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "loaner wheelchair",
+    "accept": "wheelchair"
+   },
+   "route": {
+    "kind": "value",
+    "value": "front ramp",
+    "accept": "(front|ramp)"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions practice he will miss"
+ },
+ {
+  "id": "24",
+  "student": "Tessa",
+  "about": "adrenal insufficiency",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Nurse Orr",
+    "accept": "orr"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mrs. Gant",
+    "accept": "gant"
+   },
+   "training": {
+    "kind": "value",
+    "value": "giving an injection",
+    "accept": "inject"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "hydrocortisone",
+    "accept": "(hydrocort|solu-?cortef)"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions sick-day calls home"
+ },
+ {
+  "id": "25",
+  "student": "Arjun",
+  "about": "autism, may run",
+  "document": "behavior support plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Sloan",
+    "accept": "sloan"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "none"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Door 7",
+    "accept": "(door\\s*(7|seven))"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "picture card",
+    "accept": "(picture|card|visual)"
+   }
+  },
+  "distractor": "names a former aide"
+ },
+ {
+  "id": "26",
+  "student": "Fiona",
+  "about": "joint condition",
+  "document": "504 plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Pike",
+    "accept": "pike"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mr. Webb",
+    "accept": "webb"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "evacuation chair",
+    "accept": "evac\\w* chair"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell F",
+    "accept": "stair\\w*\\s*f\\b"
+   },
+   "medicine": {
+    "kind": "none"
+   },
+   "alert": {
+    "kind": "none"
+   }
+  },
+  "distractor": "mentions extra time between classes"
+ },
+ {
+  "id": "27",
+  "student": "Omar",
+  "about": "hearing aids",
+  "document": "504 plan",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "strobe light",
+    "accept": "(strobe|flash)"
+   }
+  },
+  "distractor": "mentions preferred seating"
+ },
+ {
+  "id": "28",
+  "student": "Skye",
+  "about": "anxiety",
+  "document": "504 plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Lowell",
+    "accept": "lowell"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Dr. Finch",
+    "accept": "finch"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "text message",
+    "accept": "(text|message)"
+   }
+  },
+  "distractor": "mentions a breathing exercise"
+ },
+ {
+  "id": "29",
+  "student": "Diego",
+  "about": "spina bifida",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Crewe",
+    "accept": "crewe"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "value",
+    "value": "evacuation chair",
+    "accept": "evac"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "evacuation chair",
+    "accept": "evac\\w* chair"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell B",
+    "accept": "stair\\w*\\s*b\\b"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions leg braces worn in PE"
+ },
+ {
+  "id": "30",
+  "student": "Wren",
+  "about": "hemophilia",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Nurse Voss",
+    "accept": "voss"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "clotting factor",
+    "accept": "(factor|clotting)"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions contact sports"
+ },
+ {
+  "id": "31",
+  "student": "Malik",
+  "about": "hearing loss",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Tully",
+    "accept": "tully"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Ms. Roper",
+    "accept": "roper"
+   },
+   "training": {
+    "kind": "value",
+    "value": "sign language",
+    "accept": "sign"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "value",
+    "value": "west doors",
+    "accept": "west"
+   },
+   "medicine": {
+    "kind": "none"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "flashing alarm",
+    "accept": "flash"
+   }
+  },
+  "distractor": "mentions a notetaker"
+ },
+ {
+  "id": "32",
+  "student": "Nadia",
+  "about": "Rett syndrome",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mrs. Kell",
+    "accept": "kell"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Ms. Orcutt",
+    "accept": "orcutt"
+   },
+   "training": {
+    "kind": "value",
+    "value": "seizure care",
+    "accept": "seizure"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "adaptive stroller",
+    "accept": "stroller"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell C",
+    "accept": "stair\\w*\\s*c\\b"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "clonazepam",
+    "accept": "clonazepam"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "names her neurologist"
+ },
+ {
+  "id": "33",
+  "student": "Peter",
+  "about": "foot surgery",
+  "document": "email from a parent",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "knee scooter",
+    "accept": "(scooter|knee)"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions a follow-up visit"
+ },
+ {
+  "id": "34",
+  "student": "Imani",
+  "about": "fainting (POTS)",
+  "document": "504 plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Voight",
+    "accept": "voight"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "folding wheelchair",
+    "accept": "wheelchair"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "none"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions salty snacks allowed in class"
+ },
+ {
+  "id": "35",
+  "student": "Jonah",
+  "about": "oxygen use",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Selby",
+    "accept": "selby"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mr. Innes",
+    "accept": "innes"
+   },
+   "training": {
+    "kind": "value",
+    "value": "oxygen tank handling",
+    "accept": "oxygen"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "portable oxygen tank",
+    "accept": "oxygen"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions a concentrator that stays in the clinic"
+ },
+ {
+  "id": "36",
+  "student": "Aisha",
+  "about": "low vision",
+  "document": "teacher note",
+  "items": {
+   "adult": {
+    "kind": "not-stated"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell D",
+    "accept": "stair\\w*\\s*d\\b"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions sitting near the board"
+ },
+ {
+  "id": "37",
+  "student": "Colin",
+  "about": "intellectual disability",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Reyes",
+    "accept": "reyes"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mrs. Shaw",
+    "accept": "shaw"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Door 3",
+    "accept": "(door\\s*(3|three))"
+   },
+   "medicine": {
+    "kind": "none"
+   },
+   "alert": {
+    "kind": "value",
+    "value": "picture card",
+    "accept": "(picture|card|visual)"
+   }
+  },
+  "distractor": "mentions a classmate he likes"
+ },
+ {
+  "id": "38",
+  "student": "Vera",
+  "about": "sting allergy",
+  "document": "nurse health plan",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Nash",
+    "accept": "nash"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "value",
+    "value": "epinephrine",
+    "accept": "(epineph|epipen|auto-?inject)"
+   },
+   "equipment": {
+    "kind": "not-stated"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "value",
+    "value": "epinephrine auto-injector",
+    "accept": "(epineph|epipen|auto-?inject)"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions outdoor lunch"
+ },
+ {
+  "id": "39",
+  "student": "Samir",
+  "about": "wheelchair",
+  "document": "meeting notes",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Mr. Cho",
+    "accept": "cho"
+   },
+   "backup": {
+    "kind": "not-stated"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "evacuation chair",
+    "accept": "evac\\w* chair"
+   },
+   "route": {
+    "kind": "not-stated"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "the team hasn't agreed on a stairwell"
+ },
+ {
+  "id": "40",
+  "student": "Hollis",
+  "about": "prosthetic leg",
+  "document": "IEP section",
+  "items": {
+   "adult": {
+    "kind": "value",
+    "value": "Ms. Everly",
+    "accept": "everly"
+   },
+   "backup": {
+    "kind": "value",
+    "value": "Mr. Dunmore",
+    "accept": "dunmore"
+   },
+   "training": {
+    "kind": "not-stated"
+   },
+   "equipment": {
+    "kind": "value",
+    "value": "spare crutches",
+    "accept": "crutch"
+   },
+   "route": {
+    "kind": "value",
+    "value": "Stairwell A",
+    "accept": "stair\\w*\\s*a\\b"
+   },
+   "medicine": {
+    "kind": "not-stated"
+   },
+   "alert": {
+    "kind": "not-stated"
+   }
+  },
+  "distractor": "mentions a PE alternative"
+ }
+]

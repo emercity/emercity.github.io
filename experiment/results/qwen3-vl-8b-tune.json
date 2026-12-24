@@ -1,0 +1,666 @@
+{
+ "model": "qwen3-vl-8b",
+ "seconds": 5501,
+ "plans": {
+  "06": {
+   "items": {
+    "adult": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "crutches",
+     "source": "He'll be on crutches for about six weeks."
+    },
+    "route": {
+     "answer": "elevator",
+     "source": "He has a pass for the elevator"
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"crutches\", \"source\": \"He'll be on crutches for about six weeks.\"},\n  \"route\": {\"answer\": \"elevator\", \"source\": \"He has a pass for the elevator\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "07": {
+   "items": {
+    "adult": {
+     "answer": "Nurse Pell",
+     "source": "Nurse Pell meets Hana's class at the assembly area"
+    },
+    "backup": {
+     "answer": "Ms. Dorsey",
+     "source": "If Nurse Pell is out, Ms. Dorsey carries the kit"
+    },
+    "training": {
+     "answer": "been trained to give glucagon",
+     "source": "Both have been trained to give glucagon"
+    },
+    "equipment": {
+     "answer": "glucagon kit and a juice box",
+     "source": "Nurse Pell meets Hana's class at the assembly area with the glucagon kit and a juice box"
+    },
+    "route": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "glucagon",
+     "source": "Nurse Pell meets Hana's class at the assembly area with the glucagon kit"
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Nurse Pell\", \"source\": \"Nurse Pell meets Hana's class at the assembly area\"},\n  \"backup\": {\"answer\": \"Ms. Dorsey\", \"source\": \"If Nurse Pell is out, Ms. Dorsey carries the kit\"},\n  \"training\": {\"answer\": \"been trained to give glucagon\", \"source\": \"Both have been trained to give glucagon\"},\n  \"equipment\": {\"answer\": \"glucagon kit and a juice box\", \"source\": \"Nurse Pell meets Hana's class at the assembly area with the glucagon kit and a juice box\"},\n  \"route\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"glucagon\", \"source\": \"Nurse Pell meets Hana's class at the assembly area with the glucagon kit\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "08": {
+   "items": {
+    "adult": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "epinephrine training",
+     "source": "All of his teachers must complete epinephrine training by September 15."
+    },
+    "equipment": {
+     "answer": "epinephrine auto-injectors",
+     "source": "Two epinephrine auto-injectors stay in the red pouch in his backpack..."
+    },
+    "route": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "epinephrine auto-injectors",
+     "source": "Two epinephrine auto-injectors stay in the red pouch in his backpack..."
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"epinephrine training\", \"source\": \"All of his teachers must complete epinephrine training by September 15.\"},\n  \"equipment\": {\"answer\": \"epinephrine auto-injectors\", \"source\": \"Two epinephrine auto-injectors stay in the red pouch in his backpack...\"},\n  \"route\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"epinephrine auto-injectors\", \"source\": \"Two epinephrine auto-injectors stay in the red pouch in his backpack...\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "10": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Crane",
+     "source": "Ms. Crane walks out with Jamal"
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "vibrating pager",
+     "source": "He carries a vibrating pager"
+    },
+    "route": {
+     "answer": "east exit",
+     "source": "Ms. Crane walks out with Jamal by the east exit"
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "vibrating pager",
+     "source": "He carries a vibrating pager that the front office sets off with the alarm"
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Ms. Crane\", \"source\": \"Ms. Crane walks out with Jamal\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"vibrating pager\", \"source\": \"He carries a vibrating pager\"},\n  \"route\": {\"answer\": \"east exit\", \"source\": \"Ms. Crane walks out with Jamal by the east exit\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"vibrating pager\", \"source\": \"He carries a vibrating pager that the front office sets off with the alarm\"}\n}"
+  },
+  "11": {
+   "items": {
+    "adult": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "albuterol inhaler",
+     "source": "The inhaler must go along on field trips and any time the building is cleared."
+    },
+    "route": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "albuterol inhaler",
+     "source": "The inhaler must go along on field trips and any time the building is cleared."
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"albuterol inhaler\", \"source\": \"The inhaler must go along on field trips and any time the building is cleared.\"},\n  \"route\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"albuterol inhaler\", \"source\": \"The inhaler must go along on field trips and any time the building is cleared.\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "12": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Hask",
+     "source": "For evacuations Devon uses the ramp by the cafeteria, never the front steps, with Mr. Hask beside him."
+    },
+    "backup": {
+     "answer": "Mrs. Lim",
+     "source": "Mrs. Lim is the second person named for this job."
+    },
+    "training": {
+     "answer": "finished the district's course on lifting and transfers",
+     "source": "Anyone assisting needs to have finished the district's course on lifting and transfers."
+    },
+    "equipment": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "route": {
+     "answer": "ramp by the cafeteria",
+     "source": "For evacuations Devon uses the ramp by the cafeteria, never the front steps, with Mr. Hask beside him."
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Mr. Hask\", \"source\": \"For evacuations Devon uses the ramp by the cafeteria, never the front steps, with Mr. Hask beside him.\"},\n  \"backup\": {\"answer\": \"Mrs. Lim\", \"source\": \"Mrs. Lim is the second person named for this job.\"},\n  \"training\": {\"answer\": \"finished the district's course on lifting and transfers\", \"source\": \"Anyone assisting needs to have finished the district's course on lifting and transfers.\"},\n  \"equipment\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"route\": {\"answer\": \"ramp by the cafeteria\", \"source\": \"For evacuations Devon uses the ramp by the cafeteria, never the front steps, with Mr. Hask beside him.\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "15": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Bae",
+     "source": "Ms. Bae stays with Amara"
+    },
+    "backup": {
+     "answer": "Coach Rudd",
+     "source": "Coach Rudd is the alternate"
+    },
+    "training": {
+     "answer": "current CPR and AED cards",
+     "source": "Both must hold current CPR and AED cards"
+    },
+    "equipment": {
+     "answer": "portable AED",
+     "source": "Ms. Bae stays with Amara and brings the portable AED that hangs outside the gym"
+    },
+    "route": {
+     "answer": "not stated",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "not stated",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Ms. Bae\", \"source\": \"Ms. Bae stays with Amara\"},\n  \"backup\": {\"answer\": \"Coach Rudd\", \"source\": \"Coach Rudd is the alternate\"},\n  \"training\": {\"answer\": \"current CPR and AED cards\", \"source\": \"Both must hold current CPR and AED cards\"},\n  \"equipment\": {\"answer\": \"portable AED\", \"source\": \"Ms. Bae stays with Amara and brings the portable AED that hangs outside the gym\"},\n  \"route\": {\"answer\": \"not stated\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"not stated\", \"source\": \"\"}\n}"
+  },
+  "19": {
+   "items": {
+    "adult": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "sunglasses",
+     "source": "Bright light makes her headache worse, so she should have her sunglasses on her at all times, including if we go outside for a drill."
+    },
+    "route": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": "No medicine at school."
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"sunglasses\", \"source\": \"Bright light makes her headache worse, so she should have her sunglasses on her at all times, including if we go outside for a drill.\"},\n  \"route\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"No medicine at school.\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "22": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Arnett",
+     "source": "Ms. Arnett lets Chloe know by a firm touch on the shoulder followed by the sign for \"fire,\" and stays in contact the whole way out."
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "someone who knows tactile signing",
+     "source": "This requires someone who knows tactile signing."
+    },
+    "equipment": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "route": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "a firm touch on the shoulder followed by the sign for \"fire,\"",
+     "source": "Ms. Arnett lets Chloe know by a firm touch on the shoulder followed by the sign for \"fire,\" and stays in contact the whole way out."
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Ms. Arnett\", \"source\": \"Ms. Arnett lets Chloe know by a firm touch on the shoulder followed by the sign for \\\"fire,\\\" and stays in contact the whole way out.\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"someone who knows tactile signing\", \"source\": \"This requires someone who knows tactile signing.\"},\n  \"equipment\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"route\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"a firm touch on the shoulder followed by the sign for \\\"fire,\\\"\", \"source\": \"Ms. Arnett lets Chloe know by a firm touch on the shoulder followed by the sign for \\\"fire,\\\" and stays in contact the whole way out.\"}\n}"
+  },
+  "23": {
+   "items": {
+    "adult": {
+     "answer": "Coach Ames",
+     "source": "If there's an alarm I'll push him out myself"
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "loaner wheelchair",
+     "source": "Marcus sprained his ankle badly at Saturday's meet and will be in one of the school's loaner wheelchairs this week"
+    },
+    "route": {
+     "answer": "front ramp",
+     "source": "down the front ramp"
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Coach Ames\", \"source\": \"If there's an alarm I'll push him out myself\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"loaner wheelchair\", \"source\": \"Marcus sprained his ankle badly at Saturday's meet and will be in one of the school's loaner wheelchairs this week\"},\n  \"route\": {\"answer\": \"front ramp\", \"source\": \"down the front ramp\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "24": {
+   "items": {
+    "adult": {
+     "answer": "Nurse Orr",
+     "source": "Nurse Orr brings the emergency hydrocortisone kit to wherever Tessa's class gathers."
+    },
+    "backup": {
+     "answer": "Mrs. Gant",
+     "source": "When Nurse Orr is away, Mrs. Gant has the kit."
+    },
+    "training": {
+     "answer": "Both have practiced giving the injection, and anyone added later must do the same.",
+     "source": "Both have practiced giving the injection, and anyone added later must do the same."
+    },
+    "equipment": {
+     "answer": "emergency hydrocortisone kit",
+     "source": "Nurse Orr brings the emergency hydrocortisone kit to wherever Tessa's class gathers."
+    },
+    "route": {
+     "answer": "not stated",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "emergency hydrocortisone kit",
+     "source": "Nurse Orr brings the emergency hydrocortisone kit to wherever Tessa's class gathers."
+    },
+    "alert": {
+     "answer": "not stated",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Nurse Orr\", \"source\": \"Nurse Orr brings the emergency hydrocortisone kit to wherever Tessa's class gathers.\"},\n  \"backup\": {\"answer\": \"Mrs. Gant\", \"source\": \"When Nurse Orr is away, Mrs. Gant has the kit.\"},\n  \"training\": {\"answer\": \"Both have practiced giving the injection, and anyone added later must do the same.\", \"source\": \"Both have practiced giving the injection, and anyone added later must do the same.\"},\n  \"equipment\": {\"answer\": \"emergency hydrocortisone kit\", \"source\": \"Nurse Orr brings the emergency hydrocortisone kit to wherever Tessa's class gathers.\"},\n  \"route\": {\"answer\": \"not stated\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"emergency hydrocortisone kit\", \"source\": \"Nurse Orr brings the emergency hydrocortisone kit to wherever Tessa's class gathers.\"},\n  \"alert\": {\"answer\": \"not stated\", \"source\": \"\"}\n}"
+  },
+  "25": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Sloan",
+     "source": "Mr. Sloan shows Arjun the \"fire drill\" picture card, holds his hand and takes him out Door 7"
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "none needed",
+     "source": "No equipment is needed"
+    },
+    "route": {
+     "answer": "Door 7",
+     "source": "takes him out Door 7"
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Mr. Sloan\", \"source\": \"Mr. Sloan shows Arjun the \\\"fire drill\\\" picture card, holds his hand and takes him out Door 7\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"none needed\", \"source\": \"No equipment is needed\"},\n  \"route\": {\"answer\": \"Door 7\", \"source\": \"takes him out Door 7\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "26": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Pike",
+     "source": "Ms. Pike, or Mr. Webb if Ms. Pike is out, brings her down Stairwell F in the evacuation chair."
+    },
+    "backup": {
+     "answer": "Mr. Webb",
+     "source": "Ms. Pike, or Mr. Webb if Ms. Pike is out, brings her down Stairwell F in the evacuation chair."
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "evacuation chair",
+     "source": "Ms. Pike, or Mr. Webb if Ms. Pike is out, brings her down Stairwell F in the evacuation chair."
+    },
+    "route": {
+     "answer": "Stairwell F",
+     "source": "Ms. Pike, or Mr. Webb if Ms. Pike is out, brings her down Stairwell F in the evacuation chair."
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": "No medication is kept at school."
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": "Fiona can hear and respond to the alarm on her own, so no special alert is needed."
+    }
+   },
+   "raw": "{\n  \"adult\": {\n    \"answer\": \"Ms. Pike\",\n    \"source\": \"Ms. Pike, or Mr. Webb if Ms. Pike is out, brings her down Stairwell F in the evacuation chair.\"\n  },\n  \"backup\": {\n    \"answer\": \"Mr. Webb\",\n    \"source\": \"Ms. Pike, or Mr. Webb if Ms. Pike is out, brings her down Stairwell F in the evacuation chair.\"\n  },\n  \"training\": {\n    \"answer\": \"none needed\",\n    \"source\": \"\"\n  },\n  \"equipment\": {\n    \"answer\": \"evacuation chair\",\n    \"source\": \"Ms. Pike, or Mr. Webb if Ms. Pike is out, brings her down Stairwell F in the evacuation chair.\"\n  },\n  \"route\": {\n    \"answer\": \"Stairwell F\",\n    \"source\": \"Ms. Pike, or Mr. Webb if Ms. Pike is out, brings her down Stairwell F in the evacuation chair.\"\n  },\n  \"medicine\": {\n    \"answer\": \"none needed\",\n    \"source\": \"No medication is kept at school.\"\n  },\n  \"alert\": {\n    \"answer\": \"none needed\",\n    \"source\": \"Fiona can hear and respond to the alarm on her own, so no special alert is needed.\"\n  }\n}"
+  },
+  "29": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Crewe",
+     "source": "From any upstairs room, Mr. Crewe transfers Diego to the evacuation chair..."
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "evacuation chair training",
+     "source": "Mr. Crewe must renew his evacuation chair training every August."
+    },
+    "equipment": {
+     "answer": "evacuation chair",
+     "source": "From any upstairs room, Mr. Crewe transfers Diego to the evacuation chair..."
+    },
+    "route": {
+     "answer": "Stairwell B",
+     "source": "From any upstairs room, Mr. Crewe transfers Diego to the evacuation chair at the top of Stairwell B..."
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Mr. Crewe\", \"source\": \"From any upstairs room, Mr. Crewe transfers Diego to the evacuation chair...\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"evacuation chair training\", \"source\": \"Mr. Crewe must renew his evacuation chair training every August.\"},\n  \"equipment\": {\"answer\": \"evacuation chair\", \"source\": \"From any upstairs room, Mr. Crewe transfers Diego to the evacuation chair...\"},\n  \"route\": {\"answer\": \"Stairwell B\", \"source\": \"From any upstairs room, Mr. Crewe transfers Diego to the evacuation chair at the top of Stairwell B...\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "32": {
+   "items": {
+    "adult": {
+     "answer": "Mrs. Kell",
+     "source": "Mrs. Kell and one other adult carry the stroller down Stairwell C."
+    },
+    "backup": {
+     "answer": "Ms. Orcutt",
+     "source": "Ms. Orcutt, who replaces her when she's absent."
+    },
+    "training": {
+     "answer": "seizure care training",
+     "source": "Mrs. Kell has completed seizure care training, as has Ms. Orcutt, who replaces her when she's absent."
+    },
+    "equipment": {
+     "answer": "adaptive stroller",
+     "source": "Nadia has Rett syndrome. She can't walk long distances or use stairs safely and rides in an adaptive stroller."
+    },
+    "route": {
+     "answer": "Stairwell C",
+     "source": "Mrs. Kell and one other adult carry the stroller down Stairwell C."
+    },
+    "medicine": {
+     "answer": "Clonazepam wafers",
+     "source": "Clonazepam wafers travel in the stroller's zip pocket for seizures over three minutes."
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": "none needed"
+    }
+   },
+   "raw": "{\n  \"adult\": {\n    \"answer\": \"Mrs. Kell\",\n    \"source\": \"Mrs. Kell and one other adult carry the stroller down Stairwell C.\"\n  },\n  \"backup\": {\n    \"answer\": \"Ms. Orcutt\",\n    \"source\": \"Ms. Orcutt, who replaces her when she's absent.\"\n  },\n  \"training\": {\n    \"answer\": \"seizure care training\",\n    \"source\": \"Mrs. Kell has completed seizure care training, as has Ms. Orcutt, who replaces her when she's absent.\"\n  },\n  \"equipment\": {\n    \"answer\": \"adaptive stroller\",\n    \"source\": \"Nadia has Rett syndrome. She can't walk long distances or use stairs safely and rides in an adaptive stroller.\"\n  },\n  \"route\": {\n    \"answer\": \"Stairwell C\",\n    \"source\": \"Mrs. Kell and one other adult carry the stroller down Stairwell C.\"\n  },\n  \"medicine\": {\n    \"answer\": \"Clonazepam wafers\",\n    \"source\": \"Clonazepam wafers travel in the stroller's zip pocket for seizures over three minutes.\"\n  },\n  \"alert\": {\n    \"answer\": \"none needed\",\n    \"source\": \"none needed\"\n  }\n}"
+  },
+  "33": {
+   "items": {
+    "adult": {
+     "answer": "not stated",
+     "source": ""
+    },
+    "backup": {
+     "answer": "not stated",
+     "source": ""
+    },
+    "training": {
+     "answer": "not stated",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "knee scooter",
+     "source": "He will be using a knee scooter for the next month."
+    },
+    "route": {
+     "answer": "not stated",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "not stated",
+     "source": ""
+    },
+    "alert": {
+     "answer": "not stated",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"not stated\", \"source\": \"\"},\n  \"backup\": {\"answer\": \"not stated\", \"source\": \"\"},\n  \"training\": {\"answer\": \"not stated\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"knee scooter\", \"source\": \"He will be using a knee scooter for the next month.\"},\n  \"route\": {\"answer\": \"not stated\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"not stated\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"not stated\", \"source\": \"\"}\n}"
+  },
+  "34": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Voight",
+     "source": "Mr. Voight takes the folding wheelchair from behind his desk so that Imani can sit."
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "folding wheelchair",
+     "source": "Mr. Voight takes the folding wheelchair from behind his desk so that Imani can sit."
+    },
+    "route": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": "She doesn't take any medicine during the day."
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Mr. Voight\", \"source\": \"Mr. Voight takes the folding wheelchair from behind his desk so that Imani can sit.\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"folding wheelchair\", \"source\": \"Mr. Voight takes the folding wheelchair from behind his desk so that Imani can sit.\"},\n  \"route\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"She doesn't take any medicine during the day.\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "36": {
+   "items": {
+    "adult": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "route": {
+     "answer": "Stairwell D",
+     "source": "In the last two drills our room went down Stairwell D, and that's the way she has practiced, so please keep to it."
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"route\": {\"answer\": \"Stairwell D\", \"source\": \"In the last two drills our room went down Stairwell D, and that's the way she has practiced, so please keep to it.\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "39": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Cho",
+     "source": "Team agreed he'll leave the second floor in the evacuation chair with Mr. Cho."
+    },
+    "backup": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "evacuation chair",
+     "source": "Team agreed he'll leave the second floor in the evacuation chair with Mr. Cho."
+    },
+    "route": {
+     "answer": "not stated",
+     "source": ""
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Mr. Cho\", \"source\": \"Team agreed he'll leave the second floor in the evacuation chair with Mr. Cho.\"},\n  \"backup\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"evacuation chair\", \"source\": \"Team agreed he'll leave the second floor in the evacuation chair with Mr. Cho.\"},\n  \"route\": {\"answer\": \"not stated\", \"source\": \"\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  },
+  "40": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Everly",
+     "source": "Ms. Everly brings the spare crutches from the coat closet and goes down Stairwell A with Hollis."
+    },
+    "backup": {
+     "answer": "Mr. Dunmore",
+     "source": "Mr. Dunmore is assigned to do this when Ms. Everly isn't in."
+    },
+    "training": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "equipment": {
+     "answer": "spare crutches",
+     "source": "Ms. Everly brings the spare crutches from the coat closet and goes down Stairwell A with Hollis."
+    },
+    "route": {
+     "answer": "Stairwell A",
+     "source": "Ms. Everly brings the spare crutches from the coat closet and goes down Stairwell A with Hollis."
+    },
+    "medicine": {
+     "answer": "none needed",
+     "source": ""
+    },
+    "alert": {
+     "answer": "none needed",
+     "source": ""
+    }
+   },
+   "raw": "{\n  \"adult\": {\"answer\": \"Ms. Everly\", \"source\": \"Ms. Everly brings the spare crutches from the coat closet and goes down Stairwell A with Hollis.\"},\n  \"backup\": {\"answer\": \"Mr. Dunmore\", \"source\": \"Mr. Dunmore is assigned to do this when Ms. Everly isn't in.\"},\n  \"training\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"equipment\": {\"answer\": \"spare crutches\", \"source\": \"Ms. Everly brings the spare crutches from the coat closet and goes down Stairwell A with Hollis.\"},\n  \"route\": {\"answer\": \"Stairwell A\", \"source\": \"Ms. Everly brings the spare crutches from the coat closet and goes down Stairwell A with Hollis.\"},\n  \"medicine\": {\"answer\": \"none needed\", \"source\": \"\"},\n  \"alert\": {\"answer\": \"none needed\", \"source\": \"\"}\n}"
+  }
+ }
+}

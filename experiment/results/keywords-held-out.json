@@ -1,0 +1,505 @@
+{
+ "model": "keywords",
+ "plans": {
+  "13": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "Ms. Adler"
+    },
+    "training": {
+     "answer": "Grace has Down syndrome and follows routines well once she knows what is coming."
+    },
+    "equipment": {
+     "answer": "none needed"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "14": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "16": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "He knows the building well and hears the alarm like anyone else, so no additional alert is necessary."
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "Stairwell B"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "17": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "evacuation chair"
+    },
+    "route": {
+     "answer": "Stairwell A"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "18": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "20": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "Ms. Kerr"
+    },
+    "training": {
+     "answer": "Staff in this role complete seizure response training each year."
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "21": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Toomey"
+    },
+    "backup": {
+     "answer": "Nurse Hale"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "wheelchair"
+    },
+    "route": {
+     "answer": "Stairwell E"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "27": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "28": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Lowell"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "30": {
+   "items": {
+    "adult": {
+     "answer": "Nurse Voss"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "31": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "Ms. Roper"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "none needed"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "35": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Selby"
+    },
+    "backup": {
+     "answer": "Mr. Innes"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "37": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Reyes"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "Door 3"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "picture card"
+    }
+   }
+  },
+  "38": {
+   "items": {
+    "adult": {
+     "answer": "Ms. Nash"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "Ms. Nash has been trained to use it."
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "epinephrine"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "01": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Osei"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "Ms. Feld completed the evacuation chair course in August."
+    },
+    "equipment": {
+     "answer": "evacuation chair"
+    },
+    "route": {
+     "answer": "Stairwell C"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "02": {
+   "items": {
+    "adult": {
+     "answer": "Mrs. Ibarra"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "The adult with Caleb has to be current in seizure first aid."
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "03": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "none needed"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "04": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "Ms. Quill"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "not stated"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "05": {
+   "items": {
+    "adult": {
+     "answer": "not stated"
+    },
+    "backup": {
+     "answer": "not stated"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "not stated"
+    },
+    "route": {
+     "answer": "Stairwell A"
+    },
+    "medicine": {
+     "answer": "none needed"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  },
+  "09": {
+   "items": {
+    "adult": {
+     "answer": "Mr. Bright"
+    },
+    "backup": {
+     "answer": "Ms. Yoo"
+    },
+    "training": {
+     "answer": "not stated"
+    },
+    "equipment": {
+     "answer": "wheelchair"
+    },
+    "route": {
+     "answer": "Stairwell D"
+    },
+    "medicine": {
+     "answer": "not stated"
+    },
+    "alert": {
+     "answer": "not stated"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+You read one student's school document and pull out what it says about getting the student out of the building in an emergency. A nurse will check your work, so report only what the document says. Never guess.
+
+Find these seven items:
+- adult: the staff member named to help this student in an evacuation. Give the name. If the writer says "I" will help, give the writer's name.
+- backup: the staff member named to take over if that adult is absent.
+- training: training or certification the helping adult has or must have.
+- equipment: a device the student moves, breathes or communicates with, or is carried in, during an evacuation. Medicine and alarm devices are not equipment.
+- route: the stairwell, door, exit or ramp the student should use.
+- medicine: rescue medicine that must be available or leave the building with the student.
+- alert: how the student finds out about an alarm or drill, if it is something other than hearing the bell.
+
+For each item give an answer and the exact sentence it came from.
+- If the document states it, answer in a few words copied from the document.
+- If the document does not mention it, answer "not stated" and leave the source empty. Silence always means "not stated", even if the item seems unnecessary for this student.
+- Answer "none needed" only when a sentence in the document says so in words, such as "no equipment is needed" or "takes no medication". Copy that sentence as the source.
+- If the document says something is undecided, answer "not stated".
+
+Many items will be "not stated". Names of people who write, visit or teach are not helpers unless the document says they help in an evacuation. Things used only on normal days do not count.
+
+Reply with JSON only, in this shape:
+{"adult": {"answer": "", "source": ""}, "backup": {"answer": "", "source": ""}, "training": {"answer": "", "source": ""}, "equipment": {"answer": "", "source": ""}, "route": {"answer": "", "source": ""}, "medicine": {"answer": "", "source": ""}, "alert": {"answer": "", "source": ""}}
+
+Document:

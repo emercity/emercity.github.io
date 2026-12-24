@@ -1,0 +1,11 @@
+{
+ "frozen": "2026-12-24T02:32:01.592Z",
+ "model": "qwen3.5-9b",
+ "why": "fewest missed needs on the tuning plans: 2 of 58, against 6 (qwen3-vl-4b) and 7 (gemma-4-12b)",
+ "prompt": "35a4d3988077d1427be1d28dce71f1f0e59d6c0f38befc4657f87a1bcbb25b24",
+ "keywords": "5d6f6bc9e622e03c8029a8c2cce42c778d6857dd9619d9d70d16f70090727b39",
+ "scorer": "09d6bf620cacb28928e43d5f4843ec8049e8804d00e7c96a313d3bad2886cad8",
+ "key": "80fce94832d2dbbf526f4f8ec25275e134d5e1270300edaa63795e943f7b41b3",
+ "split": "b3f3dd03ab582ef6f1c68dd7ba82ec6834b32c6d465e82d25da5f9ad81b14837",
+ "plans": "2c2817610193cdf171ec232dbe2518322b7860dffe9bfc0b65ee485746a20b64"
+}
