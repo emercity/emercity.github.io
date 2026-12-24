@@ -70,7 +70,7 @@ button { padding: 0; border: 0; background: none; text-align: left; cursor: poin
 @keyframes give-up { to { visibility: hidden; } }
 .opener { position: fixed; inset: 0; z-index: 20; overflow: hidden; }
 .opener div { position: absolute; will-change: transform; }
-.opener-sheet, .opener-piece { inset: 0; }
+.opener-piece { inset: 0; }
 .opener-sheet, .opener-logo { transform-origin: 0 0; }
 .opener-sheet { background: var(--white); }
 .opener-piece > svg { display: block; width: 100%; height: 100%; overflow: visible; }
