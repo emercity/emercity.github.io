@@ -12,6 +12,15 @@
     <link rel="preload" href="./fonts/overpass-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./src/site/style.css" />
+    <script>
+      // Play the opening once per visit and on a refresh. Never for a link into the page, the back button, or reduced motion.
+      try {
+        const how = performance.getEntriesByType('navigation')[0]?.type;
+        const first = !sessionStorage.getItem('opened');
+        if ((first || how === 'reload') && how !== 'back_forward' && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('curtain');
+        sessionStorage.setItem('opened', 'yes');
+      } catch {}
+    </script>
   </head>
   <body>
     <a class="skip" href="#how">Skip to how it would work</a>

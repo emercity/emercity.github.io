@@ -90,6 +90,7 @@ export class Stage {
   private hovered: Pick | null = null;
   private visible = true;
   private frame = 0;
+  private held = false;
 
   constructor(
     private readonly school: School,
@@ -547,6 +548,10 @@ export class Stage {
     this.wake();
   }
 
+  /** Draws once, unseen, so the slow first frame is over before anyone is looking. Then waits. */
+  hold(): void { this.held = true; }
+  release(): void { this.held = false; this.wake(); }
+
   private wake(): void {
     if (!this.frame && this.visible && !document.hidden) { this.clock.getDelta(); this.frame = requestAnimationFrame(() => this.tick()); }
   }
@@ -555,7 +560,7 @@ export class Stage {
     this.frame = 0;
     const dt = Math.min(0.05, this.clock.getDelta());
     this.time += dt;
-    if (this.intro < 1) this.intro = Math.min(1, this.intro + dt / 3.1);
+    if (this.intro < 1 && !this.held) this.intro = Math.min(1, this.intro + dt / 3.1);
     const rise = this.intro < 1 ? smooth((this.intro - 0.22) / 0.5) : null;
     this.building = rise !== null && this.wantBuilding ? rise : this.still ? this.wantBuilding : damp(this.building, this.wantBuilding, 3.4, dt);
     if (Math.abs(this.building - this.wantBuilding) < 0.0005) this.building = this.wantBuilding;
@@ -570,7 +575,7 @@ export class Stage {
     this.settling = busy ? 0.6 : Math.max(0, this.settling - dt);
     this.renderer.shadowMap.needsUpdate = busy || this.settling > 0;
     this.renderer.render(this.scene, this.camera);
-    if (this.visible && !document.hidden) this.frame = requestAnimationFrame(() => this.tick());
+    if (this.visible && !document.hidden && !this.held) this.frame = requestAnimationFrame(() => this.tick());
   }
 
   private placeBuilding(dt: number): void {

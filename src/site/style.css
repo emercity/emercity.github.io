@@ -64,6 +64,17 @@ button { padding: 0; border: 0; background: none; text-align: left; cursor: poin
 .logo { display: block; width: min(100%, var(--logo)); }
 .logo img { display: block; width: 100%; height: auto; }
 
+/* ───────── How the page opens ───────── */
+.curtain body::before { content: ''; position: fixed; inset: 0; z-index: 20; background: var(--white); animation: give-up 0s 4s forwards; }
+/* If the opening never starts, the white cover removes itself. */
+@keyframes give-up { to { visibility: hidden; } }
+.opener { position: fixed; inset: 0; z-index: 20; overflow: hidden; }
+.opener div { position: absolute; will-change: transform; }
+.opener-sheet, .opener-piece { inset: 0; }
+.opener-sheet, .opener-logo { transform-origin: 0 0; }
+.opener-sheet { background: var(--white); }
+.opener-piece > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
 /* ───────── The idea, told beside the school that acts it out ───────── */
 .school { position: relative; display: grid; grid-template-columns: var(--column) minmax(0, 1fr); }
 .words { grid-area: 1 / 1; }
@@ -123,7 +134,7 @@ a:hover { text-decoration-thickness: 4px; }
 .looking:not(.touched) .tag::before { content: 'Click '; }
 .nudge { position: absolute; left: 1.75rem; bottom: 1.6rem; max-width: 21rem; font-size: var(--small); line-height: 1.4; pointer-events: none; transition: opacity .3s, visibility 0s; }
 .nudge b { display: block; font-size: var(--lead); font-weight: 800; line-height: 1.3; }
-.nudge.gone, .school:not(.looking) .nudge { opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; }
+.nudge.gone, .nudge.waiting, .school:not(.looking) .nudge { opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; }
 .touch, #who { display: none; }
 @media (hover: none) { .mouse { display: none; } .touch { display: inline; } .looking:not(.touched) .tag::before { content: 'Tap '; } }
 

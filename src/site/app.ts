@@ -25,7 +25,8 @@ function h<K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<string, 
 const $ = <T extends Element = HTMLElement>(selector: string): T => document.querySelector<T>(selector)!;
 const sr = (text: string) => h('span', { class: 'sr' }, text);
 
-export async function start(): Promise<void> {
+/** `uncovered` resolves once the visitor can see the school, which is when it should rise. */
+export async function start(uncovered: Promise<void> = Promise.resolve()): Promise<void> {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const wide = matchMedia('(min-width: 1100px)');
 
@@ -473,6 +474,10 @@ export async function start(): Promise<void> {
       },
       hover,
     }, still);
+    stage.hold();
+    // The hint would sit on top of the flat map, so it waits for the school to rise.
+    $('#nudge').classList.toggle('waiting', !still);
+    void uncovered.then(() => { stage?.release(); setTimeout(() => $('#nudge').classList.remove('waiting'), 2300); });
     addEventListener('resize', layout);
     $('#nudge').hidden = false;
     render();

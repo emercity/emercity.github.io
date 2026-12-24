@@ -18,6 +18,12 @@ describe('the logo', () => {
     }
   });
 
+  it('names every part the opening moves', () => {
+    const parts = [...read('public/logo.svg').matchAll(/data-part="(\w+)"/g)].map((m) => m[1]);
+    expect(parts).toEqual(['tower', 'ground', 'adult', 'upstairs', 'student', 'roof', 'emercity', 'schools']);
+    for (const part of parts) expect(read('src/site/curtain.ts')).toContain(`piece('${part}'`);
+  });
+
   it('never uses red, green or yellow, which mean something else on the page', () => {
     for (const file of ['public/logo.svg', 'public/logo-on-navy.svg', 'public/icon.svg']) {
       const used = [...read(file).matchAll(/#[0-9a-f]{3,6}/gi)].map((m) => m[0].toLowerCase());
