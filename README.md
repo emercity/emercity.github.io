@@ -1,4 +1,7 @@
-# Emercity Schools
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="public/logo-on-navy.svg" />
+  <img src="public/logo.svg" alt="Emercity Schools" width="380" />
+</picture>
 
 **Does every student's emergency plan still work today?**
 
@@ -16,6 +19,7 @@ This repo is the website, and the working demo inside it.
 | `src/school/` | The made-up school: rooms, schedules, students, staff |
 | `src/model/` | The 3D school and how people walk through it |
 | `src/site/` | The page, and the story that the model acts out |
+| `brand/` | A square version of the logo, for profile pictures |
 | `tests/` | Checks on the rules, the drill, the story, the colors and the published numbers |
 | `experiment/` | Our first try at reading plans with a small open model |
 
