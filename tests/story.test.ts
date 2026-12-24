@@ -18,6 +18,12 @@ describe('the story says only what the rules say', () => {
     expect(beats).toEqual([...Object.keys(SCENES), 'try']);
   });
 
+  it('invites a click on the opening screen, on a student who is really there', () => {
+    expect(SCENES.open.cast).toEqual(['maya']);
+    expect(factsFor(SCHOOL, dayOf('open'), SCHOOL.students.find((s) => s.id === 'maya')!, SCENES.open.period).room!.id).toBe('204');
+    expect(html).toMatch(/id="nudge" aria-hidden="true" hidden>/);
+  });
+
   it('Maya has a good plan: every plan holds, and Ms. Ortiz takes the chair down Stairwell A', () => {
     expect(breaks('open')).toEqual([]);
     expect(breaks('plan')).toEqual([]);

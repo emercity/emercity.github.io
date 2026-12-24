@@ -42,6 +42,9 @@ export async function start(): Promise<void> {
   /** What the visitor had going in the last step, kept while they reread the story. */
   let theirs: { changes: Changes; assignments: readonly Assignment[]; period: Period; picked: Pick | null } = { changes: NO_CHANGES, assignments: [], period: 3, picked: null };
   const scene = (): Scene | null => (beat === 'try' ? null : SCENES[beat]);
+  /** On the opening screen visitors can look around. They can change things once the story is over. */
+  const looking = () => beat === 'open';
+  let touched = false;
 
   const today = () => dayFrom(changes, assignments);
   const inPeriod = (all: readonly Check[], p: Period) => all.filter((c) => c.period === p);
@@ -88,7 +91,8 @@ export async function start(): Promise<void> {
   }
 
   function pick(next: Pick | null): void {
-    if (drill || scene()) return;
+    if (drill || (scene() && !looking())) return;
+    if (looking() && next) touched = true;
     picked = next && picked?.kind === next.kind && picked.id === next.id ? null : next;
     note = '';
     render();
@@ -197,7 +201,11 @@ export async function start(): Promise<void> {
     const results = s ? !!s.results : true;
     $('#school').classList.toggle('telling', s !== null);
     $('#school').classList.toggle('results', results);
-    for (const part of ['#strip', '#card', '#view', '.find']) $(part).inert = s !== null;
+    $('#school').classList.toggle('looking', looking());
+    $('#school').classList.toggle('touched', touched);
+    for (const part of ['#strip', '#view', '.find']) $(part).inert = s !== null;
+    $('#card').inert = s !== null && !looking();
+    $('#who').textContent = looking() && picked ? curl(`${describe(picked)}.`) : '';
 
     for (const b of document.querySelectorAll<HTMLButtonElement>('[data-change]')) b.setAttribute('aria-checked', String(isOn(changes, b.dataset.change as ChangeId)));
     for (const label of document.querySelectorAll<HTMLLabelElement>('.bells label')) {
@@ -226,8 +234,8 @@ export async function start(): Promise<void> {
 
     const target = picked?.kind === 'student' ? now.find((c) => c.student === picked!.id) : undefined;
     const options = target && !target.holds ? coverOptions(SCHOOL, day, target.student, period).slice(0, 3) : [];
-    drawCard(now, bad, target, options, results);
-    stage?.update({ day, period, checks: now, picked, helpers: drill || s ? [] : options.map((o) => o.staff.id), cast: s?.cast ?? null });
+    drawCard(now, bad, target, options, results || (looking() && picked !== null));
+    stage?.update({ day, period, checks: now, picked, helpers: drill || s ? [] : options.map((o) => o.staff.id), cast: looking() && picked ? [picked.id] : s?.cast ?? null });
     layout();
     drawFind(day);
     drawDay(all);
@@ -395,21 +403,23 @@ export async function start(): Promise<void> {
     const card = $('#card');
     const s = scene();
     const view = s ? 0 : $('#view').offsetHeight;
-    if (!wide.matches) { stage.setInsets({ left: 14, right: 14, top: 34, bottom: 14 + view }); return; }
+    if (!wide.matches) { stage.setInsets({ left: 14, right: 14, top: 34, bottom: 14 + (looking() ? $('#nudge').offsetHeight + 16 : view) }); return; }
     const strip = !s || s.results ? $('#strip').offsetHeight : 0;
     stage.setInsets({ left: 44, right: card.hidden ? 44 : card.offsetWidth + 28, top: 58, bottom: strip + view + 26 });
   }
 
   function hover(p: Pick | null, x: number, y: number): void {
     const tip = $('#tip');
-    tip.hidden = !p || drill !== null || scene() !== null;
+    tip.hidden = !p || drill !== null || (scene() !== null && !looking());
     if (!p) return;
-    const day = today();
-    const text = p.kind === 'student' ? `${studentOf(p.id).name} ${studentOf(p.id).about}`
-      : p.kind === 'staff' ? `${staffOf(p.id).name}, ${staffOf(p.id).role}`
-      : p.kind === 'stair' ? `Stairwell ${p.id}, ${day.stairsOpen[p.id as StairId] ? 'open' : 'closed'}` : capital(roomName(p.id));
-    tip.textContent = curl(text);
+    tip.textContent = curl(describe(p));
     tip.style.transform = `translate(${x + 16}px, ${y + 18}px)`;
+  }
+
+  function describe(p: Pick): string {
+    return p.kind === 'student' ? `${studentOf(p.id).name} ${studentOf(p.id).about}`
+      : p.kind === 'staff' ? `${staffOf(p.id).name}, ${staffOf(p.id).role}`
+      : p.kind === 'stair' ? `Stairwell ${p.id}, ${today().stairsOpen[p.id as StairId] ? 'open' : 'closed'}` : capital(roomName(p.id));
   }
 
   // Point at a line of the example and its sentence lights up, and the other way round.
@@ -440,6 +450,8 @@ export async function start(): Promise<void> {
   const beats = [...document.querySelectorAll<HTMLElement>('[data-beat]')];
   let turning = 0;
   const follow = () => {
+    // The invitation has done its job once someone scrolls. On phones the model is below the words, so there it waits for the story.
+    $('#nudge').classList.toggle('gone', wide.matches && scrollY > 90);
     const line = innerHeight * (wide.matches ? 0.5 : 0.74);
     const at = beats.filter((b) => b.getBoundingClientRect().top <= line).at(-1) ?? beats[0]!;
     const next = at.dataset.beat as Beat;
@@ -462,6 +474,7 @@ export async function start(): Promise<void> {
       hover,
     }, still);
     addEventListener('resize', layout);
+    $('#nudge').hidden = false;
     render();
     follow();
   } catch (error) {

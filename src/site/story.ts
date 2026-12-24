@@ -25,7 +25,8 @@ const COVER: Assignment = { student: 'maya', period: 3, staff: 'abara' };
 const scene = (s: Partial<Scene>): Scene => ({ changes: NO_CHANGES, assignments: [], period: 3, student: null, cast: [], ...s });
 
 export const SCENES: Record<Exclude<Beat, 'try'>, Scene> = {
-  open: scene({}),
+  // Maya's name is the invitation: on this screen it reads "Click Maya".
+  open: scene({ cast: ['maya'] }),
   plan: scene({ student: 'maya', cast: ['maya', 'ortiz'] }),
   sick: scene({ changes: OUT, cast: ['maya', 'ortiz', 'gray'], unseen: true }),
   alarm: scene({ changes: OUT, cast: ['maya'], drill: true }),
