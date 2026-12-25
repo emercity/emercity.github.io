@@ -59,7 +59,7 @@ describe('the story says only what the rules say', () => {
 
 describe('the copy keeps the brief\'s promises', () => {
   it('credits all four of us and says what has not been reviewed', () => {
-    for (const name of ['Pranav Venkateswaran', 'Siddarth Sankar', 'Akshay Chapuri', 'Siva Annand']) expect(text).toContain(name);
+    for (const name of ['Pranav Venkateswaran', 'Siddarth Sankar', 'Akshay Chapuri', 'Siva Anand']) expect(text).toContain(name);
     expect(text).toContain('No professional has reviewed our rules.');
   });
 

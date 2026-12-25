@@ -42,7 +42,7 @@ npm run dev
 
 ## Who made this
 
-Pranav Venkateswaran, Siddarth Sankar, Akshay Chapuri and Siva Annand, juniors at Thomas Jefferson High School for Science and Technology. We also made Emercity, a household emergency app that won the 2026 Congressional App Challenge in Virginia's 10th District.
+Pranav Venkateswaran, Siddarth Sankar, Akshay Chapuri and Siva Anand, juniors at Thomas Jefferson High School for Science and Technology. We also made Emercity, a household emergency app that won the 2026 Congressional App Challenge in Virginia's 10th District.
 
 ## License
 
