@@ -34,6 +34,15 @@ describe('being found', () => {
     expect(existsSync(at(file(team.logo)))).toBe(true);
   });
 
+  it('has an icon in a format Google can show, since it does not list SVG as one', () => {
+    for (const page of pages) expect(read(page)).toMatch(/rel="icon" href="\.\/favicon-192\.png" type="image\/png"/);
+    const png = readFileSync(at('public/favicon-192.png'));
+    // Square, and a multiple of 48.
+    expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([192, 192]);
+    const ico = readFileSync(at('public/favicon.ico'));
+    expect([ico.readUInt16LE(2), ico.readUInt16LE(4)]).toEqual([1, 3]);
+  });
+
   it('has a preview picture of the size it claims', () => {
     const html = read('index.html');
     const png = readFileSync(at(file(html.match(/og:image" content="([^"]+)"/)[1])));
