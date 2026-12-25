@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emercity.github.io/sitemap.xml
